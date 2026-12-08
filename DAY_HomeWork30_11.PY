@@ -1,4 +1,4 @@
-# # DAY_HomeWork28_11
+# # DAY_HomeWork30_11
 
 # '''
 # Write  a  function  to  return  distinct  vowels 
@@ -82,33 +82,33 @@ print('iniv'   not   in   'Srinivas')#Error
 # R      a      m        a               R       a       o
 # -8    -7     -6      -5     -4      -3     -2      -1
 # '''
-a = 'Rama Rao'
-print(a [ : 7 : 2])#a[1:7:2]
-print(a [ : 7])# a[1:7:1]
-print(a [2 : 4])#a[2:4:1]
-print(a [2 : ])#a[2:8:1]
-print(a [ : 4 ])#a[1:4]
-print(a [ : : 2])  #  a[0 : 8 : 2]  --->  string  from  indexes  0  to  7  in  steps  of  2  i.e.  Rm<space>a
-print(a [-6 : -1])#a[-6:-1:-1]
-print(a [-6 : ])#a[-6:-1]
-print(a [: -4 : -1])#a[-8:-4:-1]
-print(a [-3 : -1])#
-print(a [-3 : ])#a[-3:-1]
-print(a [ : : ])#a[0:8:2]
-print(a [ : ])#a[0:8]
-print(a [ : : -1])#a[-8:-1:-1]
-print(a [ : : -2])  #  a[-1 : -9 : -2]  --->  string  from  indexes  -1   to  -8  in  steps  of   -2  i.e. oRaa
-print(a [ -2 : : -2])#a[-2:-9:-2]
-print(a [2 : 8])#a[2:8:1]
-print(a [2 : 8 : -1])#Error
-print(a [ : -6 : -1])#
-print(a [2 : -3])#a[2:-3:1]
-print(a [1 : 6 : 2])
-print(a [ : -5 : -5])#
-print(a [2 : -5])#Error
-print(a [2 : -5 : 2])#
-print(a [ : 0 : -1])#Error
-print(a [-5 : 0 : -2])#Error
+# a = 'Rama Rao'
+# print(a [ : 7 : 2])#a[1:7:2]
+# print(a [ : 7])# a[1:7:1]
+# print(a [2 : 4])#a[2:4:1]
+# print(a [2 : ])#a[2:8:1]
+# print(a [ : 4 ])#a[1:4]
+# print(a [ : : 2])  #  a[0 : 8 : 2]  --->  string  from  indexes  0  to  7  in  steps  of  2  i.e.  Rm<space>a
+# print(a [-6 : -1])#a[-6:-1:-1]
+# print(a [-6 : ])#a[-6:-1]
+# print(a [: -4 : -1])#a[-8:-4:-1]
+# print(a [-3 : -1])#
+# print(a [-3 : ])#a[-3:-1]
+# print(a [ : : ])#a[0:8:2]
+# print(a [ : ])#a[0:8]
+# print(a [ : : -1])#a[-8:-1:-1]
+# print(a [ : : -2])  #  a[-1 : -9 : -2]  --->  string  from  indexes  -1   to  -8  in  steps  of   -2  i.e. oRaa
+# print(a [ -2 : : -2])#a[-2:-9:-2]
+# print(a [2 : 8])#a[2:8:1]
+# print(a [2 : 8 : -1])#Error
+# print(a [ : -6 : -1])#
+# print(a [2 : -3])#a[2:-3:1]
+# print(a [1 : 6 : 2])
+# print(a [ : -5 : -5])#
+# print(a [2 : -5])#Error
+# print(a [2 : -5 : 2])#
+# print(a [ : 0 : -1])#Error
+# print(a [-5 : 0 : -2])#Error
 
 
 # '''
@@ -129,16 +129,16 @@ print(a [-5 : 0 : -2])#Error
 # How  to  print  the  result
 
 
-def  concat(a,b):#---->output should be Pyva<space>Jathon
-    #a=Java
-    #b=Python
-    ct_a=b[:2]+a[2:]
-    ct_b=a[:2]+b[2:]
-    return ct_a+" "+ct_b
-a=eval(input("Enter Input:"))
-b=eval(input("Enter Input"))
-result=concat(a,b)
-print("Result:",result)
+# def  concat(a,b):#---->output should be Pyva<space>Jathon
+#     #a=Java
+#     #b=Python
+#     ct_a=b[:2]+a[2:]
+#     ct_b=a[:2]+b[2:]
+#     return ct_a+" "+ct_b
+# a=eval(input("Enter Input:"))
+# b=eval(input("Enter Input"))
+# result=concat(a,b)
+# print("Result:",result)
 
 
 '''
@@ -160,16 +160,16 @@ print("Result:",result)
 # How  to  print  the  result
 
 
-def  first_last(a):
-    if len(a)>4:
-        new_a=a[:2]+a[-2:]
-        return new_a
-    else:
-        return " "
+# def  first_last(a):
+#     if len(a)>4:
+#         new_a=a[:2]+a[-2:]
+#         return new_a
+#     else:
+#         return " "
 
-a=eval(input("Enter Input"))
-result=first_last(a)
-print("Result:",result)
+# a=eval(input("Enter Input"))
+# result=first_last(a)
+# print("Result:",result)
 
 
 
@@ -189,13 +189,13 @@ print("Result:",result)
 # How  to  read  a  string
 # How  to  call  rotate()  function
 
-def  rotate(a):
-    for i in range(len(a)):
-        print(a)
-        a=a[1:]+a[0]
+# def  rotate(a):
+#     for i in range(len(a)):
+#         print(a)
+#         a=a[1:]+a[0]
 
-a=eval(input("Enter Input"))
-rotate(a)
+# a=eval(input("Enter Input"))
+# rotate(a)
 
 
 
@@ -231,6 +231,25 @@ rotate(a)
 # How  to  read  2nd  string
 # How  to  call  merge()  function
 # How  to  print  the  result
+
+
+
+
+
+# def merge(a, b):
+#     c = ''
+#     for i in range(min(len(a), len(b))):
+#         c = c + a[i] + b[i]
+#     if len(a) > len(b):
+#         c = c + a[len(b):]
+#     else:
+#         c = c + b[len(a):]
+#     return c
+# a = input("Enter first string: ")
+# b = input("Enter second string: ")
+# result = merge(a, b)
+# print("Merged string:", result)
+
 
 
 len()  function  demo  program  (Home  work)
@@ -327,3 +346,19 @@ def  next(a):
 How  to  read  string
 How  to  call  next()  function
 How  to  print  the  result
+
+
+# def next(a):
+#     b = ''
+
+#     for i in range(0, len(a), 2):
+#         ch = a[i]
+#         num = int(a[i + 1])
+#         new_char = chr(ord(ch) + num)
+#         b = b + ch + new_char
+#     return b
+# a = input("Enter a string: ")
+
+# result = next(a)
+
+# print("Result:", result)
